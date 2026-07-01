@@ -1,0 +1,12 @@
+﻿---
+description: Osnovna pravila za rent platformu - uvek primenjuju
+alwaysApply: true
+---
+
+# Opsta pravila
+
+- Uvek koristi TypeScript, ne JavaScript
+- Svi API endpointi moraju imati validaciju ulaznih podataka
+- Nikada ne cuvaj lozinke, API kljuceve ni tajne u kodu
+- Uvek koristi environment variables za konfiguraciju
+- Koristi srpski jezik za poruke korisnicima, engleski za kod i komentare

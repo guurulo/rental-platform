@@ -1,0 +1,25 @@
+﻿---
+description: Bezbednosna pravila za rent platformu - autentifikacija, autorizacija, ogranicenja
+alwaysApply: true
+---
+
+# Bezbednosna pravila
+
+## Ogranicenja naloga
+- Maksimalno 3 naloga sa iste IP adrese dnevno
+- Verifikacija emaila pre objave prvog oglasa
+- Maksimalno 5 oglasa po novom korisniku u prva 24h
+
+## Rate limiting
+- 100 zahteva po minutu po korisniku
+- 20 login pokusaja po IP adresi dnevno
+
+## Validacija
+- UVEK validiraj sve korisnicke unose na SERVERU
+- Koristi Zod za validaciju TypeScript tipova
+- Nikada ne veruj klijentskoj validaciji
+
+## Autentifikacija
+- Koristi JWT token za autentifikaciju
+- Token ima rok trajanja od 24h
+- Implementiraj refresh token mehanizam
